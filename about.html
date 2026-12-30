@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>About — Saidul Alom Laskar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="about" class="min-h-screen flex flex-col">
+  <header id="siteHeader" class="sticky top-0 z-40 backdrop-blur-md border-b border-theme" style="background: color-mix(in srgb, var(--bg) 84%, transparent);"></header>
+
+  <main class="flex-1">
+    
+        <section class="max-w-5xl mx-auto px-4 sm:px-6 pt-14 sm:pt-20 pb-10 fade-up">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+            <div class="lg:col-span-7">
+              <p class="font-mono-code text-xs uppercase tracking-[0.2em] accent-text mb-2">About</p>
+              <h1 id="aboutName" class="text-3xl sm:text-5xl font-extrabold tracking-tight mb-2"></h1>
+              <p id="aboutTitle" class="font-serif-display text-2xl sm:text-3xl accent-text mb-6"></p>
+              <div id="aboutBody" class="space-y-4 text-sm sm:text-base text-muted leading-relaxed"></div>
+            </div>
+            <div class="lg:col-span-5 surface rounded-3xl p-6">
+              <h2 class="text-xs font-bold uppercase tracking-wider text-muted mb-4">Core Stack</h2>
+              <div id="skillsGrid" class="flex flex-wrap gap-2"></div>
+            </div>
+          </div>
+        </section>
+        
+  </main>
+
+  <footer id="siteFooter" class="border-t border-theme py-7 mt-12"></footer>
+
+  <script src="js/portfolio-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
